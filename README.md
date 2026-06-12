@@ -1,6 +1,6 @@
-## 👋 Hey, I'm Noah
+## 👋 Hey, I'm Hugo
 
-### **working as a product engineer at [fal](https://fal.ai)**
+### **working as a product engineer at [voidream](https://voidream.com)**
 
 > Currently studying **GI physiology** and learning about **public market dynamics**.
 
@@ -26,4 +26,4 @@
 
 ---
 
-Shoot me a DM on [x](https://x.com/noahsolomon)
+Shoot me a DM on [x](https://x.com/hhwjsw711)
